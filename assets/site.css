@@ -1123,3 +1123,44 @@ nav a[aria-current="page"] {
     margin-bottom: 24px;
   }
 }
+
+
+/* Managed IT content: existing brand palette and responsive patterns. */
+.managed-feature { background: var(--wash); }
+.managed-intro { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); align-items:start; gap:60px; }
+.managed-checks { padding:0; margin:0; list-style:none; }
+.managed-checks li { border-bottom:1px solid var(--line); padding:18px 0 18px 32px; position:relative; }
+.managed-checks li:first-child { padding-top:4px; }
+.managed-checks li:before { content:"✓"; color:#186d60; font-weight:700; position:absolute; left:0; }
+.managed-checks li strong,.managed-checks li span {display:block;}
+.managed-checks li span {color:var(--muted);}
+.managed-intro .language-link {margin:18px 0 0;text-decoration:underline;text-underline-offset:4px;}
+.managed-hero .managed-language {margin-top:24px;}
+.managed-hero .managed-language a {text-decoration:underline;text-underline-offset:4px;color:#fff;}
+.managed-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;}
+.managed-grid article,.managed-scope {background:#fff;border:1px solid var(--line);padding:28px;}
+.managed-grid article p {margin-bottom:0;}
+.managed-scope {border-left:4px solid #186d60;}
+.managed-scope ol {padding-left:22px;}
+.managed-scope li {margin:10px 0;}
+/* Keyboard readability and long email addresses at narrow widths. */
+.site-footer a,.contact-link strong {overflow-wrap:anywhere;}
+.managed-hero .button-outline {color:#fff;}
+@media(max-width:1100px) {nav{gap:12px;}.managed-intro{gap:32px;}}
+@media(max-width:900px) {
+  .nav-wrap{min-height:78px;flex-wrap:wrap;padding-block:15px;gap:15px;}
+  .menu-toggle:not([hidden]){display:block;}
+  nav{width:100%;display:flex;flex-wrap:wrap;gap:5px;padding-bottom:6px;}
+  nav a{padding:10px 13px;}
+  .js nav{display:none;}
+  .js nav.is-open{display:flex;}
+  .managed-intro{grid-template-columns:1fr;}
+  .managed-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:500px) {
+  .managed-grid{grid-template-columns:1fr;}
+  .managed-grid article,.managed-scope{padding:24px;}
+  .managed-hero h1{font-size:2.25rem;overflow-wrap:normal;}
+  .managed-hero .actions a{white-space:normal;}
+  .topbar .wrap{gap:12px;}
+}

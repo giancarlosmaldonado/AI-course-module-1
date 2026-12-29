@@ -25,20 +25,21 @@ if (toggle && nav) {
   document.addEventListener("click", (event) => {
     if (!event.target.closest(".site-header")) closeMenu();
   });
-  window.matchMedia("(max-width: 800px)").addEventListener("change", closeMenu);
+  window.matchMedia("(max-width: 900px)").addEventListener("change", closeMenu);
 }
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = String(new Date().getFullYear());
 });
 const projectEmail = document.querySelector("#email-project");
 const subjects = {
+  managed: "Managed IT consultation",
   network: "Let’s talk about network infrastructure",
   security: "Let’s talk about cybersecurity",
   cloud: "Let’s talk about cloud solutions",
   software: "Let’s talk about custom software",
 };
 const service = new URLSearchParams(window.location.search).get("service");
-if (projectEmail && Object.hasOwn(subjects, service)) {
+if (projectEmail && Object.prototype.hasOwnProperty.call(subjects, service)) {
   projectEmail.href =
     "mailto:info@itpuertorico.com?subject=" +
     encodeURIComponent(subjects[service]);
